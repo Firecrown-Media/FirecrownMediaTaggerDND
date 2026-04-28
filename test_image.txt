@@ -1,0 +1,2 @@
+Let me create a minimal JPEG test file. Since we can't create a real image easily, 
+let me check if there are any sample images we can use for testing.

@@ -1,0 +1,1 @@
+// This hook was causing issues - removing complex focus logic
